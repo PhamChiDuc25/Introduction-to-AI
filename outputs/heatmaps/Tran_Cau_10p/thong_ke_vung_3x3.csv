@@ -1,0 +1,3 @@
+﻿player,samples,tracked_time_sec,total_distance_m,avg_speed_mps,p95_speed_mps,mean_x_m,mean_y_m,peak_x_m,peak_y_m,in_singles_pct,jump_corrected_samples,front_pct,mid_pct,back_pct,left_pct,center_pct,right_pct,zone_front_left_pct,zone_front_center_pct,zone_front_right_pct,zone_mid_left_pct,zone_mid_center_pct,zone_mid_right_pct,zone_back_left_pct,zone_back_center_pct,zone_back_right_pct
+vdv_gan,1658,339.8,639.03,1.88,4.41,2.816,10.944,3.075,11.025,99.7,38,5.4,50.7,43.8,27.9,61.5,10.6,2.1,1.4,1.9,11.5,35.3,3.9,14.3,24.8,4.8
+vdv_xa,1644,339.2,780.23,2.3,5.59,3.087,3.025,3.125,3.025,99.57,33,9.5,66.3,24.2,17.0,64.5,18.4,4.9,3.4,1.2,7.4,50.6,8.3,4.7,10.5,8.9

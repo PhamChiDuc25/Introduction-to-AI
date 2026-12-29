@@ -1,0 +1,49 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+__pycache__*/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+
+# File video dung lượng lớn (không đưa lên GitHub)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+data/videos/
+outputs/preview/
+
+# Trọng số phụ & các bản model thử nghiệm (chỉ giữ outputs/model/best_model.pth)
+yolov8m.pt
+outputs/model/last_model.pth
+outputs/model_org/
+outputs/model_l2/
+outputs/model_l3/
+
+# Dữ liệu khung hình thô & nhãn nháp trung gian
+data/frames/
+data/annotations_yolo/
+data/annotations_yolo_jumps/
+data/*.zip
+data/cvat_coco_*.json
+data/annotations/instances_160.json
+data/annotations/instances_493.json
+data/annotations/instances_jumps*.json
+data/annotations/instances_merged_jump.json
+data/annotations/instances_merged_jump_v2.json
+
+# Tệp đầu ra sinh tự động & các lần test ngắn lặt vặt
+outputs/positions/
+outputs/calibration/*_ref.jpg
+outputs/calibration/YTSave_*
+outputs/calibration/hello*.json
+outputs/heatmaps/YTSave_*
+outputs/heatmaps_3_8m/
+
+# File rỗng chưa sử dụng
+evaluate.py
+infer.py

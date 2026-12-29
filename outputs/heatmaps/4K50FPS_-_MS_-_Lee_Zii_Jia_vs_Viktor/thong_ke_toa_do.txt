@@ -1,0 +1,34 @@
+======================================================================
+  BÁO CÁO THỐNG KÊ TỌA ĐỘ & VÙNG HOẠT ĐỘNG VĐV CẦU LÔNG (CHUẨN BWF)
+======================================================================
+- Nguồn tọa độ CSV:        D:\badminton_heatmap\outputs\positions\4K50FPS_-_MS_-_Lee_Zii_Jia_vs_Viktor.csv
+- Cửa sổ thời gian video:  03:20 -> 04:51 (90.8s = 1.51 phút)
+- Tổng mẫu quét / hợp lệ:  310 / 455 (lọc bỏ 31.9% cảnh replay/cận cảnh)
+- Thời lượng bóng sống:    62.2s (1.04 phút)
+- Tham số Heatmap:         bin=0.05m, sigma=0.4m, cmap=inferno
+
+--- VĐV GẦN (vdv_gan) ---
+  • Số mẫu tọa độ hợp lệ:       310
+  • Thời gian theo dõi liên tục:62.20 s
+  • Tổng quãng đường di chuyển: 134.64 m
+  • Vận tốc TB / Bứt tốc P95:   2.16 m/s  /  4.89 m/s
+  • Tọa độ trung bình (X, Y):   [2.937, 10.524] m  (độ lệch chuẩn: [1.029, 1.109] m)
+  • Tọa độ điểm nóng cực đại:   [3.375, 10.625] m
+  • Tỷ lệ đứng trong sân đơn:   99.68%
+  • Số khung bật nhảy đã neo:   7
+  • Phân bố chiều sâu (F/M/B):  Front 7.7% | Mid 69.7% | Back 22.6%
+  • Phân bố làn ngang (L/C/R):  Left 31.0% | Center 47.7% | Right 21.3%
+  • Top 3 ô chiến thuật 3x3:    mid_center (37.4%), mid_left (21.0%), mid_right (11.3%)
+
+--- VĐV XA (vdv_xa) ---
+  • Số mẫu tọa độ hợp lệ:       297
+  • Thời gian theo dõi liên tục:62.00 s
+  • Tổng quãng đường di chuyển: 131.65 m
+  • Vận tốc TB / Bứt tốc P95:   2.12 m/s  /  4.93 m/s
+  • Tọa độ trung bình (X, Y):   [3.163, 3.034] m  (độ lệch chuẩn: [0.835, 1.089] m)
+  • Tọa độ điểm nóng cực đại:   [3.625, 3.275] m
+  • Tỷ lệ đứng trong sân đơn:   99.33%
+  • Số khung bật nhảy đã neo:   12
+  • Phân bố chiều sâu (F/M/B):  Front 7.7% | Mid 70.4% | Back 21.9%
+  • Phân bố làn ngang (L/C/R):  Left 16.2% | Center 59.6% | Right 24.2%
+  • Top 3 ô chiến thuật 3x3:    mid_center (48.5%), mid_right (13.8%), back_center (9.8%)

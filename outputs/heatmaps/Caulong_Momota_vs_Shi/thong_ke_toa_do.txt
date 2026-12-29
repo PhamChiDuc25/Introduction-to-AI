@@ -1,0 +1,34 @@
+======================================================================
+  BÁO CÁO THỐNG KÊ TỌA ĐỘ & VÙNG HOẠT ĐỘNG VĐV CẦU LÔNG (CHUẨN BWF)
+======================================================================
+- Nguồn tọa độ CSV:        D:\badminton_heatmap\outputs\positions\Caulong_Momota_vs_Shi.csv
+- Cửa sổ thời gian video:  01:40 -> 02:02 (22.4s = 0.37 phút)
+- Tổng mẫu quét / hợp lệ:  72 / 113 (lọc bỏ 36.3% cảnh replay/cận cảnh)
+- Thời lượng bóng sống:    14.6s (0.24 phút)
+- Tham số Heatmap:         bin=0.05m, sigma=0.4m, cmap=inferno
+
+--- VĐV GẦN (vdv_gan) ---
+  • Số mẫu tọa độ hợp lệ:       72
+  • Thời gian theo dõi liên tục:14.60 s
+  • Tổng quãng đường di chuyển: 23.74 m
+  • Vận tốc TB / Bứt tốc P95:   1.63 m/s  /  4.18 m/s
+  • Tọa độ trung bình (X, Y):   [2.651, 10.227] m  (độ lệch chuẩn: [0.792, 1.188] m)
+  • Tọa độ điểm nóng cực đại:   [2.375, 9.525] m
+  • Tỷ lệ đứng trong sân đơn:   100.00%
+  • Số khung bật nhảy đã neo:   1
+  • Phân bố chiều sâu (F/M/B):  Front 12.5% | Mid 72.2% | Back 15.3%
+  • Phân bố làn ngang (L/C/R):  Left 37.5% | Center 54.2% | Right 8.3%
+  • Top 3 ô chiến thuật 3x3:    mid_center (43.1%), mid_left (25.0%), front_left (12.5%)
+
+--- VĐV XA (vdv_xa) ---
+  • Số mẫu tọa độ hợp lệ:       70
+  • Thời gian theo dõi liên tục:14.20 s
+  • Tổng quãng đường di chuyển: 30.92 m
+  • Vận tốc TB / Bứt tốc P95:   2.18 m/s  /  6.59 m/s
+  • Tọa độ trung bình (X, Y):   [2.854, 3.809] m  (độ lệch chuẩn: [0.733, 1.566] m)
+  • Tọa độ điểm nóng cực đại:   [3.025, 3.625] m
+  • Tỷ lệ đứng trong sân đơn:   100.00%
+  • Số khung bật nhảy đã neo:   13
+  • Phân bố chiều sâu (F/M/B):  Front 18.6% | Mid 70.0% | Back 11.4%
+  • Phân bố làn ngang (L/C/R):  Left 25.7% | Center 68.6% | Right 5.7%
+  • Top 3 ô chiến thuật 3x3:    mid_center (61.4%), front_left (17.1%), mid_left (8.6%)
